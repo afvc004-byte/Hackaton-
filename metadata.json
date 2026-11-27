@@ -1,0 +1,6 @@
+{
+  "name": "Beauchef Swap",
+  "description": "Plataforma Web3 de intercambio de tutorías entre estudiantes de Beauchef con tokens de campus y escrow en Avalanche.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
